@@ -2,6 +2,8 @@ Welcome to the super-duper-octo-tribble wiki!
 
 ***
 
+# 项目简介
+关于强化学习pop运动控制部分
 
 # 项目文件夹结构
 
